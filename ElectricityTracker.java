@@ -64,7 +64,8 @@ public class ElectricityTracker {
         }
         
         {
-            for(int i=0;i<UnitsList.size()-1;i++){
+            for(int i=0 ; i<UnitsList.size()-1 ; i++){
+                
             if(UnitsList.get(i)>UnitsList.get(i+1)){
                 System.out.println("Highest usage in "+List.get(i)+ " than "+List.get(i+1));
             }
